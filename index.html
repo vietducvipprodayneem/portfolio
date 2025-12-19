@@ -1,77 +1,187 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>La Việt Đức | Web Developer Intern</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.6;
-      color: #333;
-    }
-    h1, h2 {
-      color: #0d6efd;
-    }
-    .section {
-      margin-bottom: 30px;
-    }
-    .project {
-      padding: 15px;
-      border: 1px solid #ddd;
-      border-radius: 6px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - La Việt Đức | Web Developer Intern</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0284c7; /* Màu xanh chuyên nghiệp */
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --bg-white: #ffffff;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--light);
+            color: #333;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* Container giới hạn chiều rộng */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: var(--bg-white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header - Phần giới thiệu */
+        header {
+            text-align: center;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+        }
+
+        .avatar-placeholder {
+            width: 100px;
+            height: 100px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            margin: 0 auto 15px;
+            font-weight: bold;
+        }
+
+        h1 { margin: 0; color: var(--dark); font-size: 2.2rem; }
+        .role { color: var(--primary); font-weight: bold; font-size: 1.1rem; margin-top: 5px; text-transform: uppercase; }
+        .intro-text { color: #64748b; max-width: 600px; margin: 15px auto 0; }
+
+        /* Section chung */
+        section { margin-bottom: 40px; }
+        h2 { 
+            color: var(--dark); 
+            border-left: 5px solid var(--primary); 
+            padding-left: 15px; 
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        /* Skills - Dạng thẻ */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill-tag {
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        .skill-tag i { margin-right: 5px; }
+
+        /* Project Card */
+        .project-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 25px;
+            transition: transform 0.2s;
+            background: white;
+        }
+        .project-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary);
+        }
+        .project-title {
+            margin-top: 0;
+            color: var(--dark);
+            font-size: 1.25rem;
+        }
+        .project-tech {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: #64748b;
+        }
+        .btn-link {
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: bold;
+            border: 1px solid var(--primary);
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn-link:hover { background: var(--primary); color: white; }
+
+        /* Contact */
+        .contact-list p { margin: 10px 0; font-size: 1.1rem; }
+        .contact-list i { width: 30px; color: var(--primary); text-align: center; }
+        .contact-list a { color: #333; text-decoration: none; }
+        .contact-list a:hover { color: var(--primary); text-decoration: underline; }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            .container { padding: 20px; margin: 10px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
 </head>
 <body>
 
-  <h1>La Việt Đức</h1>
-  <p><strong>Web Developer Intern</strong></p>
+    <div class="container">
+        <header>
+            <div class="avatar-placeholder">Đ</div> <h1>La Việt Đức</h1>
+            <p class="role">Web Developer Intern</p>
+            <p class="intro-text">
+                Sinh viên Công nghệ Thông tin – Cao đẳng FPT Polytechnic. <br>
+                Đam mê Frontend, tư duy UI/UX tốt và sẵn sàng học hỏi công nghệ mới.
+            </p>
+        </header>
 
-  <div class="section">
-    <h2>Giới thiệu</h2>
-    <p>
-      Sinh viên ngành Công nghệ Thông tin – Cao đẳng FPT Polytechnic.
-      Định hướng trở thành Web Developer (Frontend).
-      Mong muốn được thực tập trong môi trường thực tế để học hỏi
-      và tích lũy kinh nghiệm sau khi tốt nghiệp.
-    </p>
-  </div>
+        <section>
+            <h2><i class="fas fa-code"></i> Kỹ Năng Chuyên Môn</h2>
+            <div class="skills-grid">
+                <span class="skill-tag"><i class="fab fa-html5"></i> HTML5 & CSS3</span>
+                <span class="skill-tag"><i class="fab fa-bootstrap"></i> Bootstrap</span>
+                <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+                <span class="skill-tag"><i class="fab fa-vuejs"></i> Vue.js (Basic)</span>
+                <span class="skill-tag"><i class="fab fa-github"></i> Git & GitHub</span>
+                <span class="skill-tag"><i class="fas fa-laptop-code"></i> VS Code</span>
+            </div>
+        </section>
 
-  <div class="section">
-    <h2>Kỹ năng</h2>
-    <ul>
-      <li>HTML, CSS (Bootstrap)</li>
-      <li>JavaScript cơ bản</li>
-      <li>VueJS cơ bản</li>
-      <li>Git / GitHub</li>
-      <li>VS Code</li>
-    </ul>
-  </div>
+        <section>
+            <h2><i class="fas fa-laptop-project"></i> Dự Án Tiêu Biểu</h2>
+            
+            <div class="project-card">
+                <h3 class="project-title">Mini Blog Website</h3>
+                <p>Website quản lý bài viết cá nhân với giao diện thân thiện.</p>
+                <ul>
+                    <li>Tính năng: Đăng ký, Đăng nhập, CRUD (Thêm/Sửa/Xóa bài viết).</li>
+                    <li>Kỹ thuật: Lưu trữ dữ liệu trực tiếp trên trình duyệt (LocalStorage).</li>
+                    <li>Làm việc nhóm: Leader team 3 người.</li>
+                </ul>
+                <div class="project-tech">
+                    <strong>Công nghệ:</strong> Vue.js, Bootstrap 5
+                </div>
+                <a href="#" class="btn-link"><i class="fab fa-github"></i> Xem Code</a>
+            </div>
+        </section>
 
-  <div class="section">
-    <h2>Dự án</h2>
-    <div class="project">
-      <h3>Mini Blog Website (VueJS + Bootstrap)</h3>
-      <ul>
-        <li>Đăng ký / đăng nhập</li>
-        <li>Tạo / sửa / xóa bài viết</li>
-        <li>Lưu dữ liệu bằng localStorage</li>
-        <li>Làm việc nhóm (2–3 người)</li>
-      </ul>
+        <section>
+            <h2><i class="fas fa-paper-plane"></i> Liên Hệ</h2>
+            <div class="contact-list">
+                <p><i class="fas fa-envelope"></i> duc**473@gmail.com</p> <p><i class="fab fa-github"></i> <a href="https://github.com/vietducvipprodayneem">vietducvipprodayneem</a></p>
+            </div>
+        </section>
     </div>
-  </div>
-
-  <div class="section">
-    <h2>Liên hệ</h2>
-    <p>Email: ducla473@gmail.com</p>
-    <p>GitHub: <a href="https://github.com/vietducvipprodayneem" target="_blank">
-      https://github.com/vietducvipprodayneem
-    </a></p>
-  </div>
 
 </body>
 </html>
